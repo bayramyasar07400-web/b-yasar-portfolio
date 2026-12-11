@@ -1,13 +1,16 @@
-# Creative developer portföyü
+# Creative Developer Portfolio
 
-Next.js 15 + React + Tailwind CSS 4, GSAP ScrollTrigger, Three.js ve Spline Viewer ile hazırlandı.
+Next.js App Router ile hazırlanmış geliştirici portföyü. Three.js telefon sahnesi, GSAP ScrollTrigger geçişleri, Tailwind CSS ve etkileşimli Spline Viewer içerir.
 
-## Başlatma
+## Çalıştırma
 
-Node.js 20.9+ kurun. Bu klasörde npm install ardından npm run dev çalıştırın. Tarayıcıda http://localhost:3000 adresini açın.
+1. Node.js 20.9 veya üzerini kurun.
+2. Bu klasörde npm install çalıştırın.
+3. npm run dev komutuyla geliştirme sunucusunu başlatın.
+4. Tarayıcıda http://localhost:3000 adresini açın.
 
-Telefonu sürükleyerek çevirebilir ve ekranındaki dört uygulama alanına tıklayabilirsiniz. ScrollTrigger başlık ve kartları kaydırma sırasında açar.
+Spline bölümü, .env.example içindeki örnek yayımlanmış sahneyi kullanır. Kendi Spline sahnenizi Viewer olarak yayımlayıp NEXT_PUBLIC_SPLINE_SCENE_URL değerini kendi .splinecode bağlantınızla değiştirin.
 
-Spline bölümü örnek bir yayınlanmış sahneyle gelir. Kendi sahnenizi Spline içinden Viewer olarak yayımlayın ve .env.local dosyasında NEXT_PUBLIC_SPLINE_SCENE_URL değerini sahne bağlantınızla değiştirin.
+Telefonu fareyle veya dokunarak sürükleyip çevirebilir, ekrandaki Projects, Code, About ve Contact uygulamalarına tıklayabilirsiniz. Telefonda geri alanına basarak ana ekrana dönülür.
 
-Ege adı ve hello@ornek.com demo bilgidir; yayınlamadan önce kendi bilgilerinizle değiştirin.
+İçerikteki Mert Kaya adı, örnek projeler ve hello@mertkaya.dev iletişim adresi yer tutucudur; yayınlamadan önce kendi bilgilerinizle değiştirin.
